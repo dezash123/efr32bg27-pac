@@ -1,0 +1,28 @@
+#[doc = "Register `IPVERSION` reader"]
+pub type R = crate::R<IpversionSpec>;
+#[doc = "Field `IPVERSION` reader - IPVERSION"]
+pub type IpversionR = crate::FieldReader;
+impl R {
+    #[doc = "Bits 0:7 - IPVERSION"]
+    #[inline(always)]
+    pub fn ipversion(&self) -> IpversionR {
+        IpversionR::new((self.bits & 0xff) as u8)
+    }
+}
+#[cfg(feature = "debug")]
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("IPVERSION")
+            .field("ipversion", &self.ipversion())
+            .finish()
+    }
+}
+#[doc = "No Description\n\nYou can [`read`](crate::Reg::read) this register and get [`ipversion::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct IpversionSpec;
+impl crate::RegisterSpec for IpversionSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`ipversion::R`](R) reader structure"]
+impl crate::Readable for IpversionSpec {}
+#[doc = "`reset()` method sets IPVERSION to value 0"]
+impl crate::Resettable for IpversionSpec {}

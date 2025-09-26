@@ -1,0 +1,43 @@
+#[doc = "Register `CONSUMER_USART1_IR` reader"]
+pub type R = crate::R<ConsumerUsart1IrSpec>;
+#[doc = "Register `CONSUMER_USART1_IR` writer"]
+pub type W = crate::W<ConsumerUsart1IrSpec>;
+#[doc = "Field `PRSSEL` reader - IR async channel select"]
+pub type PrsselR = crate::FieldReader;
+#[doc = "Field `PRSSEL` writer - IR async channel select"]
+pub type PrsselW<'a, REG> = crate::FieldWriter<'a, REG, 4>;
+impl R {
+    #[doc = "Bits 0:3 - IR async channel select"]
+    #[inline(always)]
+    pub fn prssel(&self) -> PrsselR {
+        PrsselR::new((self.bits & 0x0f) as u8)
+    }
+}
+#[cfg(feature = "debug")]
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("CONSUMER_USART1_IR")
+            .field("prssel", &self.prssel())
+            .finish()
+    }
+}
+impl W {
+    #[doc = "Bits 0:3 - IR async channel select"]
+    #[inline(always)]
+    pub fn prssel(&mut self) -> PrsselW<'_, ConsumerUsart1IrSpec> {
+        PrsselW::new(self, 0)
+    }
+}
+#[doc = "IR Consumer register\n\nYou can [`read`](crate::Reg::read) this register and get [`consumer_usart1_ir::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`consumer_usart1_ir::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct ConsumerUsart1IrSpec;
+impl crate::RegisterSpec for ConsumerUsart1IrSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`consumer_usart1_ir::R`](R) reader structure"]
+impl crate::Readable for ConsumerUsart1IrSpec {}
+#[doc = "`write(|w| ..)` method takes [`consumer_usart1_ir::W`](W) writer structure"]
+impl crate::Writable for ConsumerUsart1IrSpec {
+    type Safety = crate::Unsafe;
+}
+#[doc = "`reset()` method sets CONSUMER_USART1_IR to value 0"]
+impl crate::Resettable for ConsumerUsart1IrSpec {}
