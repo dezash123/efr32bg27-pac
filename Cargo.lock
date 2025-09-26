@@ -95,7 +95,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "efm32bg27-pac"
+name = "efr32bg27-pac"
 version = "0.1.0"
 dependencies = [
  "cortex-m",
